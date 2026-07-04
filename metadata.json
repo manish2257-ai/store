@@ -1,0 +1,6 @@
+{
+  "name": "Smart Grocery ERP",
+  "description": "A modern, professional AI-powered Wholesale Grocery ERP system with inventory, Stock, Sales, Purchases, Suppliers, and advanced Business Intelligence and Analytics.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

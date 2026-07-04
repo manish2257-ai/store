@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Smart Grocery ERP</string>
+    <string name="title_activity_main">Smart Grocery ERP</string>
+    <string name="package_name">com.smartgrocery.erp</string>
+    <string name="custom_url_scheme">com.smartgrocery.erp</string>
+</resources>
